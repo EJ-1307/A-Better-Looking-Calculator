@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator2</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator">
+            <form>
+                <div>
+                    <input type="text" class="display" readonly>
+                </div>
+                <div>
+                    <input type="button" value="AC" onclick="acc('')">
+                    <input type="button" value="DL" onclick="dd()">
+                    <input type="button" value="+" onclick="ad('+')">
+                    <input type="button" value="-" onclick="ad('-')"> 
+                </div>
+                <div>
+                    <input type="button" value="0" onclick="ad('0')">
+                    <input type="button" value="1" onclick="ad('1')">
+                    <input type="button" value="2" onclick="ad('2')">
+                    <input type="button" value="3" onclick="ad('3')">
+                </div>
+                <div>
+                    <input type="button" value="4" onclick="ad('4')">
+                    <input type="button" value="5" onclick="ad('5')">
+                    <input type="button" value="6" onclick="ad('6')">
+                    <input type="button" value="7" onclick="ad('7')">
+                </div>
+                <div>
+                    <input type="button" value="8" onclick="ad('8')">
+                    <input type="button" value="9" onclick="ad('9')">
+                    <input type="button" value="%" onclick="ad('%')">
+                    <input type="button" value="/" onclick="ad('/')">
+                </div>
+                <div>
+                    <input type="button" value="*" onclick="ad('*')">
+                    <input type="button" value="=" onclick="ed()">
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
